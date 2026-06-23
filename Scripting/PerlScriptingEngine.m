@@ -14,7 +14,7 @@
 #import "RDAtlantisMainController.h"
 #import "NSAttributedStringAdditions.h"
 //#import <CamelBones/Runtime.h>
-#import <Growl/Growl.h>
+//#import <Growl/Growl.h>
 
 @implementation PerlScriptingEngine
 
@@ -195,6 +195,7 @@
 //    id perlVersion = [_rdPerlInterpreter valueForKey:@"perlVersion"];
 //
 //    return (NSString *)perlVersion;
+    return @"";
 }
 
 - (NSString *) scriptEngineCopyright
