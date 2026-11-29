@@ -13,9 +13,13 @@ setup.
 - Keep changes scoped to the feature. When porting Objective-C code, check
   the runtime class name, selectors, call sites, and ownership of shared
   AppKit views. Preserve these interfaces unless the task changes them.
-- Update Xcode groups, build phases, and app or test target membership when
-  adding, moving, or removing sources and UI resources. Check project-file
-  edits with `plutil -lint Atlantis.xcodeproj/project.pbxproj`.
+- Keep the Xcode project in sync with the files on disk. When adding,
+  moving, or removing sources and UI resources, update Xcode groups, build
+  phases, and app or test target membership. When adding, moving, or
+  removing files under `Documentation/`, update the matching Documentation
+  group so every document is visible in Xcode, and keep documentation out
+  of build phases. Check project-file edits with
+  `plutil -lint Atlantis.xcodeproj/project.pbxproj`.
 - Before removing apparently unused files, check Xcode build and copy phases,
   source and XIB references, runtime lookups, and packaging inputs. For UI
   resource cleanup, build with fresh derived data and inspect the resulting
