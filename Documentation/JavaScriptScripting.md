@@ -106,8 +106,10 @@ Use an empty character string to address world-level preferences.
 | `setPrefixForSpawnInSession(prefix, spawn, session)` | Set the input prefix for a spawn in the event world. |
 | `uploadTextfileToWorld(path, world)`, `uploadCodefileToWorld(path, world)` | Upload a local file with Atlantis's text or code uploader. |
 
-Pass `AtlantisState["event.uuid"]` for the session argument while the
-event is running. Line replacement and routing are intended for line events.
+The AML, line replacement, and status bar functions all parse
+[AML](Developers/AML.md). Pass `AtlantisState["event.uuid"]` for the
+session argument while the event is running. Line replacement and routing
+are intended for line events.
 
 ### Variables, preferences, and connections
 
