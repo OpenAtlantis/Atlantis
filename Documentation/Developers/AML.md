@@ -18,6 +18,9 @@ The implementation is a category on `NSAttributedString` in
   into an attributed string.
 - `stringAsAML` converts an attributed string back to AML.
 
+A [design proposal](StyledTextProposal.md) describes a structured
+replacement for script use.
+
 ## Where AML is used
 
 | Purpose | JavaScript | Perl | Lua |
