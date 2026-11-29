@@ -52,6 +52,10 @@ separately when they differ.
   a commit message preview as a review step.
 - Follow [the commit template](.gitcommit) using a concise
   `type(scope): subject`.
+- Do not attribute work to an AI agent. Leave out agent
+  `Co-Authored-By` trailers, "Generated with" footers, and other agent
+  or tool credits from commit messages and from pull request titles,
+  descriptions, and comments. Do not set an AI agent as the commit author or committer.
 - Verify the remote owner and PR base before publishing, particularly in a
   fork. Use the destination the user requested. Opening a PR and merging
   it are separate actions.
