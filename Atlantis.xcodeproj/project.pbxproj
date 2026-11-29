@@ -445,6 +445,8 @@
 		A71A5D000000000000000006 /* JavaScriptScripting.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = JavaScriptScripting.md; path = Documentation/JavaScriptScripting.md; sourceTree = "<group>"; };
 		A71A5D000000000000000007 /* TruecolorWorkplan.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = TruecolorWorkplan.md; path = Documentation/TruecolorWorkplan.md; sourceTree = "<group>"; };
 		A71A50000000000000000007 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		A71A5D000000000000000200 /* AGENTS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = AGENTS.md; sourceTree = "<group>"; };
+		A71A5D000000000000000201 /* CLAUDE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CLAUDE.md; sourceTree = "<group>"; };
 		A71A50000000000000000011 /* RDAtlantisSpawnTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RDAtlantisSpawnTests.swift; sourceTree = "<group>"; };
 		A71A500000000000000000DA /* AtlantisNotificationsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlantisNotificationsTests.swift; sourceTree = "<group>"; };
 		A71A500000000000000000B1 /* AtlantisPreferenceControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlantisPreferenceControllerTests.swift; sourceTree = "<group>"; };
@@ -1111,6 +1113,8 @@
 			children = (
 				53E193FC22110F4E00A0B0BE /* Lemuria.xcodeproj */,
 				A71A50000000000000000007 /* README.md */,
+				A71A5D000000000000000200 /* AGENTS.md */,
+				A71A5D000000000000000201 /* CLAUDE.md */,
 				FFFE64BE09A3D54B003F118B /* Documentation */,
 				A71A50000000000000000013 /* Tests */,
 				080E96DDFE201D6D7F000001 /* Classes */,
