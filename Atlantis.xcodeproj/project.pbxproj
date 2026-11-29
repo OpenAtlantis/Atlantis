@@ -444,6 +444,7 @@
 		A71A5D000000000000000005 /* EngineeringLearnings.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = EngineeringLearnings.md; path = Documentation/EngineeringLearnings.md; sourceTree = "<group>"; };
 		A71A5D000000000000000006 /* JavaScriptScripting.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = JavaScriptScripting.md; path = Documentation/JavaScriptScripting.md; sourceTree = "<group>"; };
 		A71A5D000000000000000007 /* TruecolorWorkplan.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = TruecolorWorkplan.md; path = Documentation/TruecolorWorkplan.md; sourceTree = "<group>"; };
+		A71A5D000000000000000100 /* AML.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = AML.md; sourceTree = "<group>"; };
 		A71A50000000000000000007 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		A71A5D000000000000000200 /* AGENTS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = AGENTS.md; sourceTree = "<group>"; };
 		A71A5D000000000000000201 /* CLAUDE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CLAUDE.md; sourceTree = "<group>"; };
@@ -1929,12 +1930,22 @@
 				A71A5D000000000000000005 /* EngineeringLearnings.md */,
 				A71A5D000000000000000006 /* JavaScriptScripting.md */,
 				A71A5D000000000000000007 /* TruecolorWorkplan.md */,
+				A71A5D000000000000000101 /* Developers */,
 				FF84284609C68D5A008071F3 /* atlantis_versions.plist */,
 				FFFE64C609A3D579003F118B /* TODO.txt */,
 				FFFE6AED09A45192003F118B /* Variables.txt */,
 				FFA1416309C72D6500E97A43 /* Changelog.txt */,
 			);
 			name = Documentation;
+			sourceTree = "<group>";
+		};
+		A71A5D000000000000000101 /* Developers */ = {
+			isa = PBXGroup;
+			children = (
+				A71A5D000000000000000100 /* AML.md */,
+			);
+			name = Developers;
+			path = Documentation/Developers;
 			sourceTree = "<group>";
 		};
 		FFFF6D2A0999E58500E56390 /* Controllers */ = {
